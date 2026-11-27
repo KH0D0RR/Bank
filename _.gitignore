@@ -1,0 +1,19 @@
+# Compiled files
+*.class
+out/
+bin/
+
+# Saved data
+data/accounts.txt
+
+# IDE folders
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
